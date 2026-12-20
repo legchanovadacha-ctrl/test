@@ -1,0 +1,63 @@
+header {
+    background-color: rgb(207, 255, 155);
+    text-align: center; 
+    border-bottom: 1px solid black;
+}
+ body {
+    font-size: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+ }
+ .i {
+    width: 400px;
+    height: 500px;
+    margin-top: 0px;
+    margin-right: 10px;
+    border: 5px;
+    border-style: ridge;
+    border-color: rgb(0, 0, 0);
+}
+.o {
+    width: 500px;
+    height: 400px;
+    margin-top: 0px;
+    margin-right: 10px;
+    border: 5px;
+    border-style: ridge;
+    border-color: rgb(0, 0, 0);
+}
+figure {
+    margin: 0;
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+    transform: 5s;
+}
+figure:hover {
+    transform: scale(1.1);
+}
+#knopka {
+    background-color: rgb(145, 255, 0);
+    color: rgb(0, 0, 0);
+    padding: 10px;
+    border-radius: 5px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin-bottom: 10px;
+     font-size: 16px;
+}
+#knopka2 {
+    background-color: rgb(160, 255, 116);
+    color: rgb(0, 0, 0);
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin-bottom: 10px;
+    
+}
+.footer {
+    background-color: rgb(207, 255, 155);
+    padding: 20px;
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
